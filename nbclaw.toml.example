@@ -15,7 +15,7 @@ notify = "+33YOURPHONE"
 
 # --- Model / provider -------------------------------------------------
 provider = "lmstudio"           # lmstudio, generic, llamacpp, openrouter, ...
-model = "ornith-1.0-9b"
+model = "ornith-1.5-9b"
 # base_url = "http://127.0.0.1:1234"   # only if not the provider default
 # api_key = "..."                       # only for providers that need it
 
