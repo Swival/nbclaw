@@ -7,4 +7,4 @@ answers, and schedule or cancel recurring tasks.
 from .config import Config
 
 __all__ = ["Config"]
-__version__ = "0.1.0"
+__version__ = "0.1.6"
